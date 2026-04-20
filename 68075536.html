@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 2 - Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Gallery</h1>
+
+    <div class="gallery">
+        <img src="https://images.pexels.com/photos/5288728/pexels-photo-5288728.jpeg">
+        <img src="https://images.pexels.com/photos/5288729/pexels-photo-5288729.jpeg">
+        <img src="https://images.pexels.com/photos/5288730/pexels-photo-5288730.jpeg">
+        <img src="https://images.pexels.com/photos/5288731/pexels-photo-5288731.jpeg">
+        <img src="https://images.pexels.com/photos/5288732/pexels-photo-5288732.jpeg">
+        <img src="https://images.pexels.com/photos/5288733/pexels-photo-5288733.jpeg">
+    </div>
+
+    <footer>
+        <p>© 2026 รหัสนักศึกษา: 68075536</p>
+        <p>ชื่อ: ธนกร อรุณศร๊</p>
+    </footer>
+
+</body>
+</html>
